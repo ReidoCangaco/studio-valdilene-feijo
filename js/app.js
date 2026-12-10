@@ -110,3 +110,23 @@ nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
   }, { threshold: 0.12 });
   targets.forEach((el) => observer.observe(el));
 })();
+
+// Os serviços ficam em cartões no desktop e em itens expansíveis no celular.
+(() => {
+  const mobileServices = window.matchMedia("(max-width: 600px)");
+  const serviceCards = document.querySelectorAll(".service-card");
+  if (!serviceCards.length) return;
+
+  function syncServiceCards() {
+    serviceCards.forEach(card => { card.open = !mobileServices.matches; });
+  }
+
+  serviceCards.forEach(card => {
+    card.querySelector("summary").addEventListener("click", event => {
+      if (!mobileServices.matches) event.preventDefault();
+    });
+  });
+
+  syncServiceCards();
+  mobileServices.addEventListener("change", syncServiceCards);
+})();
