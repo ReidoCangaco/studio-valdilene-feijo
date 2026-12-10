@@ -1,0 +1,74 @@
+
+.mobile-copy{display:none}
+.service-card{display:block;padding:0}
+.service-card summary{list-style:none;display:flex;align-items:flex-start;gap:22px;padding:25px 18px 25px 0;min-height:120px;cursor:pointer}
+.service-card summary::-webkit-details-marker{display:none}
+.service-card summary>span{flex:0 0 auto;font:italic 15px "Playfair Display",serif;color:var(--gold);padding-top:4px}
+.service-card summary h3{font:500 21px "Playfair Display",serif;margin:0}
+.service-card summary>b{margin-left:auto;color:var(--gold);font-weight:400;transition:transform .2s}
+.service-card[open] summary>b{transform:rotate(45deg)}
+.service-card>p{margin:-10px 22px 24px 37px;color:var(--muted);font-size:10px;line-height:1.7;max-width:300px}
+.service-card summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media(min-width:851px){.service-card:nth-child(odd){border-right:1px solid var(--line)}.service-card:nth-child(even){padding-left:25px}}
+@media(max-width:850px){
+.site-header{height:70px}.main-nav{top:70px}
+.hero{padding-top:38px;padding-bottom:42px;gap:25px}.hero-note{margin-top:25px}
+.expertise-strip{grid-template-columns:repeat(3,minmax(0,1fr));padding:13px 4%}
+.expertise-strip>div{justify-content:center;gap:7px;padding:6px 5px;border-right:1px solid rgba(220,198,145,.2);border-bottom:0}
+.expertise-strip span{font-size:13px}.expertise-strip p{font-size:8px;line-height:1.4;letter-spacing:.5px}
+.section-pad{padding-top:62px;padding-bottom:62px}.intro-text{margin-top:16px;line-height:1.75}
+.service-grid{grid-template-columns:1fr}.service-card:nth-child(odd){border-right:0}.service-card:nth-child(even){padding-left:0}
+.service-card summary{min-height:0;padding:18px 4px;align-items:center}.service-card summary h3{font-size:19px}
+.service-card>p{margin:-4px 34px 18px;max-width:none;font-size:12px}
+.video-feature{margin-top:35px}.contact{gap:30px}
+}
+@media(max-width:600px){
+.desktop-copy{display:none!important}.mobile-copy{display:inline!important}
+.announcement{height:25px;font-size:7px;letter-spacing:1px;text-align:center;padding:0 8px}
+.site-header{padding:0 5%;height:66px}.site-header .brand-logo{width:140px;height:56px}
+.main-nav{top:66px;gap:15px;padding:18px 6%}.main-nav>a{font-size:13px}
+.hero{padding:35px 6% 38px;gap:24px}.hero .eyebrow{font-size:8px;letter-spacing:1.3px;margin-bottom:15px}
+.hero h1{font-size:clamp(36px,9.5vw,45px);letter-spacing:-1px;line-height:1.08}.hero h1 em{display:inline}
+.hero-description{font-size:13px;margin:15px 0 19px;max-width:34ch}
+.hero-actions{flex-direction:row;align-items:center;flex-wrap:wrap;gap:14px}.hero-actions .button{padding:14px 15px;font-size:10px}
+.hero-note{display:none}.hero-visual{height:min(105vw,390px);max-height:390px;width:calc(100% - 10px);margin:0 auto}
+.image-caption{right:14px;padding:10px 11px;font-size:7px;letter-spacing:.7px}.image-caption span:last-child{display:none}
+.gold-seal{width:58px;height:58px;right:-8px;top:20px;font-size:8px}
+.hero-floating-note{left:-6px;bottom:22px;padding:8px 10px;gap:8px}
+.hero-floating-note b{font-size:9px}.hero-floating-note small{font-size:6px;letter-spacing:.7px}
+.floating-note-mark{width:28px;height:28px;font-size:13px}
+.expertise-strip{padding:10px 3%}.expertise-strip>div{flex-direction:column;gap:3px;text-align:center}
+.expertise-strip p{font-size:7px;line-height:1.3}
+.section-pad{padding:52px 6%}.intro .eyebrow,.section-heading .eyebrow,.contact .eyebrow{margin-bottom:12px}
+.intro h2,.section-heading h2,.contact h2{font-size:35px;line-height:1.12}
+.intro-text{font-size:13px;max-width:34ch}.ornament{font-size:18px}
+.section-heading{gap:12px;margin-bottom:22px}.section-heading>p{font-size:12px;margin:0}
+.service-card summary{padding:16px 2px;gap:14px}.service-card summary h3{font-size:18px}
+.service-card>p{margin-left:31px;font-size:12px}
+.gallery-filters{display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;padding:2px 1px 9px;margin:18px -2px 17px;gap:7px}
+.gallery-filter{flex:0 0 auto;padding:9px 12px;font-size:9px}
+.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.gallery-item,.gallery-tall,.gallery-item:first-child,.gallery-item:last-child{grid-column:auto;grid-row:auto;height:220px}
+.gallery-item figcaption{padding:25px 9px 10px;font-size:7px;letter-spacing:.8px}
+.gallery-hint{font-size:9px;line-height:1.5}
+.video-feature{grid-template-columns:1fr;gap:14px;padding:17px;margin-top:28px}
+.video-copy .eyebrow{font-size:7px;letter-spacing:1px;margin-bottom:10px}
+.video-copy h3{font-size:27px;margin-bottom:0}.portfolio-video{width:min(100%,280px);max-height:420px}
+.quote-band{padding:38px 18px}.quote-star{font-size:18px}
+.quote-band p{font-size:19px;line-height:1.35;margin:12px 0}.quote-band p br{display:none}
+.quote-label{font-size:7px;letter-spacing:1.4px}
+.contact{grid-template-columns:1fr;gap:23px}
+.contact-copy>p:not(.eyebrow){font-size:12px;line-height:1.7;margin:14px 0 18px}
+.contact-copy .button{width:100%;justify-content:center}
+.contact-details>div{padding:13px 0}.contact-details span{margin-bottom:5px;font-size:7px}
+.contact-details a,.contact-details p{font-size:12px}
+.site-footer{padding:23px 6%;gap:10px}.site-footer .footer-logo{width:150px;height:60px}
+.site-footer>p{font-size:10px}.site-footer>span{font-size:8px}
+.floating-whatsapp{width:48px;height:48px;right:14px;bottom:14px}
+}
+@media(max-width:360px){
+.hero h1{font-size:35px}.hero-actions{align-items:stretch;flex-direction:column}
+.hero-actions .button{justify-content:center}.expertise-strip p{font-size:6px}
+.gallery-grid{gap:7px}.gallery-item,.gallery-tall,.gallery-item:first-child,.gallery-item:last-child{height:190px}
+}
+@media(prefers-reduced-motion:reduce){.service-card summary>b,.gallery-item img{transition:none}}

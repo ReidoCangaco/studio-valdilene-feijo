@@ -1,0 +1,20 @@
+PATCH V7 — STUDIO VALDILENE FEIJÓ
+
+APLICAÇÃO:
+1. Faça uma cópia de segurança da pasta studio-salao.
+2. Extraia este ZIP dentro da pasta studio-salao, permitindo substituir index.html e js/config.js.
+3. O arquivo css/mobile-v7.css será adicionado. Não apague css/style.css.
+4. Mantenha js/app.js, images/ e logo-valdilene-feijo.png existentes.
+5. Abra index.html e confira o site localmente antes do push.
+
+O que muda:
+- Layout desktop V6 preservado como base.
+- Textos mais curtos em telas pequenas.
+- Faixa de especialidades compacta.
+- Sete serviços com details/summary: cartões no desktop e expansíveis no celular.
+- Filtros de galeria em faixa rolável no celular.
+- Ajustes de vídeo, contato, rodapé e botão flutuante.
+- WhatsApp vazio, sem número fictício. Instagram preservado.
+- Mantém as fotos, vídeo, filtros, lightbox e app.js originais.
+
+Este ZIP é um patch incremental e não inclui mídia. A validação visual final deve ser feita no navegador depois de aplicar.
