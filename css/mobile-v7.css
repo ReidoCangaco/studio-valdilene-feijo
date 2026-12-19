@@ -72,3 +72,15 @@
 .gallery-grid{gap:7px}.gallery-item,.gallery-tall,.gallery-item:first-child,.gallery-item:last-child{height:190px}
 }
 @media(prefers-reduced-motion:reduce){.service-card summary>b,.gallery-item img{transition:none}}
+
+/* Serviços em grade compacta no celular */
+@media(max-width:600px){
+  .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:0;}
+  .service-card:nth-child(odd){border-right:1px solid var(--line);padding-right:8px;}
+  .service-card:nth-child(even){padding-left:8px;}
+  .service-card summary{display:grid;grid-template-columns:18px minmax(0,1fr) auto;align-items:start;gap:6px;min-height:68px;padding:13px 3px;}
+  .service-card summary>span{font-size:11px;padding-top:2px;}
+  .service-card summary h3{font-size:15px;line-height:1.2;}
+  .service-card summary>b{font-size:13px;line-height:1.1;}
+  .service-card>p{margin:0 3px 13px 27px;font-size:10px;line-height:1.5;}
+}

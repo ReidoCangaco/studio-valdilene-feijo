@@ -339,3 +339,11 @@
   .intro-short { display:inline; }
   .video-copy p:not(.eyebrow) { display:none; }
 }
+/* Certificados profissionais */
+.certificates{background:#f5f0e8}.certificate-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.certificate-card{display:flex;flex-direction:column;gap:12px;padding:14px;background:#fffdfa;border:1px solid var(--line);box-shadow:0 10px 28px rgba(42,34,20,.06);transition:transform .2s,box-shadow .2s}.certificate-card:hover{transform:translateY(-3px);box-shadow:0 15px 34px rgba(42,34,20,.12)}.certificate-card img{width:100%;height:300px;object-fit:contain;background:#f2eee7}.certificate-card span{font:500 12px/1.5 'DM Sans',sans-serif;color:#62594f}.certificate-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-width:850px){.certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.certificate-card img{height:260px}}
+@media(max-width:600px){.certificate-grid{gap:10px}.certificate-card{padding:8px;gap:8px}.certificate-card img{height:190px}.certificate-card span{font-size:10px}}
+
+/* Localização do Studio */
+.location{background:#f5f0e8}.location-card{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,.7fr);background:var(--paper);border:1px solid var(--line);box-shadow:0 14px 36px rgba(42,34,20,.08)}.location-map{min-height:390px;background:#e9e3d7}.location-map iframe{display:block;width:100%;height:100%;min-height:390px;border:0}.location-info{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:36px}.location-info .eyebrow{margin-bottom:13px}.location-info h3{font:400 29px/1.2 "Playfair Display",serif;margin:0}.location-info>p:not(.eyebrow){color:var(--muted);font-size:12px;margin:12px 0 24px}.location-info .button{min-height:46px}
+@media(max-width:700px){.location-card{grid-template-columns:1fr}.location-map,.location-map iframe{min-height:300px}.location-info{padding:24px}.location-info h3{font-size:25px}}

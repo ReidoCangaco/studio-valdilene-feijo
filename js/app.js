@@ -98,7 +98,7 @@ nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
 (() => {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduceMotion || !("IntersectionObserver" in window)) return;
-  const targets = document.querySelectorAll(".intro, .services, .gallery, .quote-band, .contact");
+  const targets = document.querySelectorAll(".intro, .services, .certificates, .quote-band, .contact");
   targets.forEach((el) => el.classList.add("scroll-reveal"));
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach((entry) => {
